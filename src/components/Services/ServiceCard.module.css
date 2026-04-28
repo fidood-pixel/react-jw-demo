@@ -1,0 +1,7 @@
+/* Service card hover — expanding teal background circle */
+.card:hover .bgCircle {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  background-color: #006670;
+}

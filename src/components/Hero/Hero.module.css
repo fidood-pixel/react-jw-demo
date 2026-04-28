@@ -1,0 +1,26 @@
+/* ============================================
+   Hero Slider — Slide Transition System
+   
+   Replicates the original homepage.html effect:
+   - Active slide: opacity 1, scale(1)   → "zoom-in / fade-in"
+   - Inactive slide: opacity 0, scale(1.1) → "zoom-out / fade-out"
+   
+   The transition is applied on the BASE .slide class so it
+   animates smoothly in BOTH directions (gaining & losing active).
+   ============================================ */
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: scale(1.1);
+  pointer-events: none;
+  transition: transform 1.5s cubic-bezier(0.4, 0, 0.2, 1),
+              opacity 1.5s ease-in-out;
+}
+
+.active {
+  opacity: 1;
+  transform: scale(1);
+  pointer-events: auto;
+}
